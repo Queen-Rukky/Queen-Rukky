@@ -1,11 +1,5 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f0f,50:1a1a2e,100:16213e&height=120&section=header&text=Rukayat%20Oyindamola&fontSize=40&fontColor=e8d5b7&fontAlignY=65&animation=fadeIn&desc=Data%20Analyst%20%7C%20Paid%20Media%20Analytics%20%7C%20Sales%20%26%20Product%20Brands&descSize=14&descAlignY=85&descColor=c9a96e"/>
-
-</div>
-
-<div align="center">
-
 [
 
 ![Available for Freelance](https://img.shields.io/badge/🟢_Available_for_Freelance-Paid_Media_Analytics-c9a96e?style=for-the-badge&labelColor=0f0f0f)
